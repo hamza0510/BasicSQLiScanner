@@ -1,0 +1,21 @@
+2026-03-19 16:01:53,804 - INFO - Starting SQL injection scan on: http://192.168.18.50//vulnerabilities/sqli/?id=1&Submit=Submit
+2026-03-19 16:01:53,804 - INFO - Method: GET, Threads: 3, Delay: 0.5s
+2026-03-19 16:01:53,805 - INFO - Found 2 parameter(s) to scan
+2026-03-19 16:01:53,806 - INFO - Scanning parameter: id
+2026-03-19 16:01:53,806 - INFO - Scanning parameter: Submit
+2026-03-19 16:02:06,298 - INFO - No vulnerabilities found.
+2026-03-19 16:02:38,943 - INFO - Starting SQL injection scan on: http://testphp.vulnweb.com/artists.php?artist=1
+2026-03-19 16:02:38,944 - INFO - Method: GET, Threads: 5, Delay: 1.0s
+2026-03-19 16:02:38,944 - INFO - Found 1 parameter(s) to scan
+2026-03-19 16:02:38,945 - INFO - Scanning parameter: artist
+2026-03-19 16:07:03,527 - INFO - No vulnerabilities found.
+2026-03-19 16:16:23,561 - ERROR - Error testing DVWA: HTTPConnectionPool(host='192.168.18.50', port=80): Max retries exceeded with url: /login.php (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.18.50', port=80) at 0x2ae1e066120>, 'Connection to 192.168.18.50 timed out. (connect timeout=None)'))
+2026-03-19 16:16:57,104 - INFO - Starting SQL injection scan on: http://testphp.vulnweb.com/artists.php?artist=1
+2026-03-19 16:16:57,105 - INFO - Method: GET, Threads: 3, Delay: 0.5s
+2026-03-19 16:16:57,105 - INFO - Found 1 parameter(s) to scan
+2026-03-19 16:16:57,106 - INFO -   - artist: 1
+2026-03-19 16:16:57,106 - INFO - Scanning parameter: artist
+2026-03-19 16:21:09,176 - INFO - 
+==================================================
+2026-03-19 16:21:09,176 - INFO - SCAN COMPLETE: No vulnerabilities found.
+2026-03-19 16:21:09,177 - INFO - ==================================================
